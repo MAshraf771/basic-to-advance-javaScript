@@ -25,3 +25,9 @@ let obj = {
 let uId = Symbol("uId");
 obj[uId] = "002";
 obj;
+
+// type coercion it is a concept where one type convert automatically
+console.log("5" + 5);
+console.log("5" - 5);
+console.log(true - false);
+console.log(true + true);
