@@ -31,3 +31,7 @@ console.log("5" + 5);
 console.log("5" - 5);
 console.log(true - false);
 console.log(true + true);
+
+// truthy vs falsy values
+
+//  0,false,"",null NaN,  document.all
