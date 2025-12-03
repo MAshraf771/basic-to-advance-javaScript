@@ -59,3 +59,16 @@ function impure() {
 }
 
 console.log(impure());
+
+// closures -> ek fnc jo return kare ek aur function aur
+// return hone waala function humesha youse karega parent fnc
+// ka koi variable
+
+function closures() {
+  let n = "khan";
+  return () => {
+    return n;
+  };
+}
+let myNam = closures();
+myNam();
