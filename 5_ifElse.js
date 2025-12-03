@@ -52,3 +52,12 @@ function getGrade(score) {
 }
 
 console.log(getGrade(98));
+
+// rock-paper-scissors
+
+function rps(user, computer) {
+  if (user === "rock" && computer === "scissor") return "user";
+  if (user === "paper" && computer === "scissor") return "computer";
+  if (user === "scissor" && computer === "rock") return "computer";
+}
+rps("rock", "scissor");
