@@ -44,3 +44,18 @@ console.log(
     return a + b;
   })
 );
+
+//  pure vs impure func
+// aisa fnc jo ki baahar ki value ko naa badle wo hai pure fnc
+
+function pure() {
+  let a = 10;
+  console.log(a);
+}
+// aisa fnc jo baahar ki value ko badal de wo hai impure functions
+let d = 2;
+function impure() {
+  return d++;
+}
+
+console.log(impure());
