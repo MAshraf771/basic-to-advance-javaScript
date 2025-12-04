@@ -41,11 +41,10 @@ newMar[3] = 3;
 //   return e % 2 == 1;
 // });
 // let m = mark.includes(101)
-let s = mark.reverse();
+// let s = mark.reverse();
 // let m = mark.slice(0,11)
-let m = mark.sort((a, b) => {
-  if (a > b) return -1;
-  // if (a < b) return -1;
-});
-
-console.log(m);
+// let m = mark.sort((a, b) => {
+//   if (a > b) return 1;
+//   if (a < b) return -1;
+// });
+// console.log(m);
