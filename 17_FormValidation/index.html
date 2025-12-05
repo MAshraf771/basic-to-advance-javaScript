@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+
+    }
+
+    html,
+    body {
+      width: 100%;
+      height: 100%;
+      background-color: #222;
+
+    }
+
+
+
+    input,
+    select,
+    textarea {
+      display: block;
+      color: #ffff;
+      background-color: #222;
+      padding: 5px 30px;
+      border: 1px solid #dddd;
+      font-size: 30px;
+    }
+
+    select,
+    textarea {
+      color: #ffff;
+      background-color: #222;
+    }
+
+    input+input {
+      margin-top: 10px;
+    }
+
+    .container {
+      padding: 30px;
+
+      height: 100%;
+      width: 100%;
+      background-color: #222;
+      /* color: #fff; */
+    }
+
+    small {
+      color: red;
+      font-size: 0.8rem;
+      display: none;
+
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <form action="">
+
+      <input id="name" type="text" placeholder="name">
+      <div class="idx">
+        <small class="err">your name should be greater then 2 characters</small>
+        <br>
+      </div>
+      <br>
+
+      <input id="email" type="email" placeholder="email">
+      <br>
+      <br>
+      <input id="password" type="password" placeholder="password">
+      <small>please give six digit password</small>
+
+      <br>
+      <br>
+      <select id="slect">
+        <option value="male">male</option>
+        <option value="female">female</option>
+        <option value="others">others</option>
+      </select>
+      <br>
+      <br>
+      <textarea id="textarea" placeholder="tell us abut you..."></textarea>
+      <br>
+      <br>
+      <input id="submit" id="name" type="submit">
+    </form>
+
+  </div>
+  <!-- <script>
+    let names = document.querySelector("#name");
+    let email = document.querySelector("#email");
+    let password = document.querySelector("#password");
+    let select = document.querySelector("#select");
+    let textarea = document.querySelector("#textarea");
+    let form = document.querySelector("form");
+    let nameIdx = document.querySelector(".idx");
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      if (names.value.length > 2) {
+        nameIdx.style.display = "none";
+      } else {
+        nameIdx.style.display = "block";
+      }
+    });
+
+  </script> -->
+  <script src="./script.js"></script>
+</body>
+
+</html>

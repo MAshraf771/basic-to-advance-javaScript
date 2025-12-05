@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html body {
+      background-color: black;
+      width: 100%;
+      height: 100%;
+      color: #ffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-top: 300px;
+    }
+
+    .container {
+      width: 300px;
+      background-color: rgb(42, 42, 42);
+      border-radius: 5px;
+      box-shadow: 0px 0px 2px #fff;
+      padding: 20px 30px;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 17px;
+      margin-bottom: 15px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+    }
+
+    label {
+      font-size: 20px;
+    }
+
+    input {
+      height: 30px;
+      background-color: black;
+      border: none;
+      color: #fff;
+    }
+
+    button {
+      width: 100%;
+      height: 30px;
+      background-color: rgb(15, 68, 18);
+      border: none;
+      color: #ffff;
+      cursor: pointer;
+
+    }
+
+    .error {
+      color: red;
+      height: 20px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h2>email and password validator</h2>
+    <form action="" id="login-form">
+      <div class="form-group">
+        <label for="email">email:</label>
+        <input type="email" name="email" id="email" placeholder="enter your email">
+        <p class="error" id="emial-error"></p>
+      </div>
+      <div class="form-group">
+        <label for="password">password:</label>
+        <input type="password" name="password" id="password" placeholder="enter your password">
+        <p class="error" id="password-error"></p>
+      </div>
+      <button type="submit">validate</button>
+    </form>
+  </div>
+  <script src="./script.js"></script>
+</body>
+
+</html>
