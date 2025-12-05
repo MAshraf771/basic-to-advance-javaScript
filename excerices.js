@@ -41,4 +41,16 @@ let a = [1, 2];
 let b = [3, 4];
 let ds = [...a, ...b];
 
-ds;
+// ds;
+
+let obj = {
+  name: "ashraf",
+  age: 17,
+  isMarred: false,
+};
+// obj
+let my = new Map();
+my.set("name", "ashraf");
+my.set("age", 17);
+my.set("isMarred", false);
+my.get("name");
