@@ -5,20 +5,72 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Document</title>
+  <!-- <style>
+    .main {}
+
+    .btn {
+      padding: 10px 30px;
+      width: 80px;
+      color: #fff;
+      border-radius: 10px;
+      background-color: red;
+    }
+
+    input[type="file"] {
+      display: none;
+    }
+  </style> -->
 </head>
 
 <body>
   <h1>hello</h1>
   <div id="l" class="container">
 
-    <ul>
+    <ul style="margin: 50px;">
       <li>this is li1</li>
       <li>this is li2</li>
       <li>this is li3</li>
       <li>this is li4</li>
     </ul>
+    <input type="text" placeholder="enter text">
   </div>
-  <script src="./13_Dom.js"></script>
+  <br>
+  <br>
+  <label id="label" for="country">country</label>
+  <select name="country" id="country">
+    <option selected disabled>select country</option>
+    <option value="pak">pakistan</option>
+    <option value="india">india</option>
+    <option value="china">china</option>
+  </select>
+
+  <br>
+  <br>
+  <br>
+  <hr>
+  <br>
+  <br>
+  <br>
+
+  <p id="para" style="font-size: 60px;">A</p>
+  <br>
+  <br>
+  <br>
+  <br>
+  <div class="main">
+    <input id="inputs" type="file">
+    <div class="btn">
+      <!-- upload file -->
+    </div>
+  </div>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <!-- <script src="./13_Dom.js"></script> -->
+  <script src="./14_Event.js"></script>
 </body>
 
 </html>
