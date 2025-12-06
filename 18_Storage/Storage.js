@@ -9,7 +9,7 @@
 // browser ke cookies naam ki property mein save hota hai and
 // ye cookie concept kam data ya light data ke liye hota
 
-//  local storage
+//!  local storage
 
 // localStorage.setItem("name", "ashraf");
 // let val = localStorage.getItem("name");
@@ -17,3 +17,7 @@
 // localStorage.removeItem("name");
 
 // localStorage.setItem("name", "khan");
+
+//!  session storage
+// sessionStorage.setItem("name", "ashraf ");
+let val = sessionStorage.getItem("name");
