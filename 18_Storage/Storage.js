@@ -33,3 +33,10 @@
 
 // document.cookie = "email=muhammadAshrafP04";
 // document.cookie = "password=ashraf ";
+
+//!  array in local Storage
+let arr = [10, 20, 30, 40, 50];
+let obj = { name: "khan", age: 17 };
+localStorage.setItem("data", JSON.stringify(arr));
+localStorage.setItem("obj", JSON.stringify(obj));
+let data = JSON.parse(localStorage.getItem("obj"));
