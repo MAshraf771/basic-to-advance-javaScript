@@ -20,4 +20,16 @@
 
 //!  session storage
 // sessionStorage.setItem("name", "ashraf ");
-let val = sessionStorage.getItem("name");
+// let val = sessionStorage.getItem("name");
+//! cookies
+
+// browser mein chhota data store karne ke liye cookies ka
+// istemaal hota hai
+
+// cookies ~4kb
+
+// localstorage sessionStorage - ~5Mb
+// !  the  data that you store on cookies is send to server automatically when the pag eis reload
+
+// document.cookie = "email=muhammadAshrafP04";
+// document.cookie = "password=ashraf ";
