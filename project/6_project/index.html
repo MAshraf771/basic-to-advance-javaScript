@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="/remix/node_modules/remixicon/fonts/remixicon.css">
+</head>
+
+<body>
+  <div class="container">
+    <div class="form-container">
+      <h2>New Call</h2>
+
+      <form>
+        <div class="input-container">
+          <label>Image URL</label>
+          <input name="imgUrl" required id="imgUrl" type="text" placeholder="https://example.com/photo.jpg" />
+
+          <label>Full Name</label>
+          <input required id="name" name="fName" type="text" placeholder="Enter full name" />
+
+          <label>Home Town</label>
+          <input required id="address" type="text" name="homeTown" placeholder="Enter home town" />
+
+          <label>Purpose</label>
+          <input required id="purpose" type="text" name="Purpose" placeholder="e.g. Quick appointment note" />
+
+        </div>
+        <div class="catagory-cont">
+          <label>Category</label>
+          <div class="category">
+            <label class="tag red">
+              <input required type="checkbox" name="category" />
+              Emergency
+            </label>
+
+            <label class="tag orange">
+              <input type="checkbox" name="category" />
+              Important
+            </label>
+
+            <label class="tag purple">
+              <input type="checkbox" name="category" />
+              Urgent
+            </label>
+
+            <label class="tag gray">
+              <input type="checkbox" name="category" />
+              No Rush
+            </label>
+          </div>
+        </div>
+
+        <div class="btn">
+          <button type="submit" class="create">Create Note</button>
+          <button type="button" class="close">Close</button>
+        </div>
+      </form>
+    </div>
+
+
+    <!-- <div class="my-f2">
+      <div class="card-container">
+        <div class="card-btn">
+          <button class="Edit">+</button>
+          <button class="upBtn">
+            <i class="ri-arrow-up-line"></i>
+
+          </button>
+          <button class="downBtn"><i class="ri-arrow-down-line"></i></button>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <div class="image">
+              <img src="../img/1f2f856bf3a020ed8ee9ecb3306ae074.jpg" alt="">
+            </div>
+            <h2 class="name">ashraf</h2>
+            <div class="about-home">
+              <p>home town</p>
+              <p class="homeTown">pakistan</p>
+            </div>
+            <div class="about-booking">
+              <p>Booking</p>
+              <p class="booking">3 times</p>
+            </div>
+            <div class="call-btn">
+              <button class="call">call</button>
+              <button class="massege">massage</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-color">
+          <div class="colors color1"></div>
+          <div class="colors color2"></div>
+          <div class="colors color3"></div>
+          <div class="colors color4"></div>
+        </div>
+      </div>
+    </div> -->
+
+    <div class="card-container">
+      <div class="card-btn">
+        <button class="Edit">+</button>
+        <button class="upBtn">
+          <i class="ri-arrow-up-line"></i>
+
+        </button>
+        <button class="downBtn"><i class="ri-arrow-down-line"></i></button>
+      </div>
+      <div class="card">
+        <div class="card-body">
+          <div class="image">
+            <img src="../img/1f2f856bf3a020ed8ee9ecb3306ae074.jpg" alt="">
+          </div>
+          <h2 class="name">ashraf</h2>
+          <div class="about-home">
+            <p>home town</p>
+            <p class="homeTown">pakistan</p>
+          </div>
+          <div class="about-booking">
+            <p>Booking</p>
+            <p class="booking">3 times</p>
+          </div>
+          <div class="call-btn">
+            <button class="call">call</button>
+            <button class="massege">massage</button>
+          </div>
+        </div>
+      </div>
+      <div class="card-color">
+        <div class="colors color1 green "></div>
+        <div class="colors color2 yellow "></div>
+        <div class="colors color3 blue "></div>
+        <div class="colors color4 pink "></div>
+      </div>
+    </div>
+
+  </div>
+  <script src="./script.js"></script>
+</body>
+
+</html>
