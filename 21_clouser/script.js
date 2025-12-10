@@ -1,3 +1,16 @@
+// closures hote hai functions jo ki kisi parent fnc ke
+// andar ho aur andar waala function return ho raha ho, and
+// retyurning fnc youse kare, parent function ka koi variable
+
+//! faayde nuksaan par
+// private variables
+// global pollution
+
+// ye sach hai fnc ke khatam hone pe aapka fnc and uske
+// variables khtm hojaate hai, par jab bhi closure banta hai to
+// aapka fnc aur uske variables ka ek backlink bnaya jaata hai
+// aur uska naam hota haio [ [environment]]
+
 function main(fname) {
   function sayName() {
     console.log(fname);
@@ -36,3 +49,14 @@ let size30 = textSize(30);
 let size50 = textSize(50);
 let size100 = textSize(100);
 btn.addEventListener("click", size100);
+
+// ex
+
+function abcd() {
+  let age = 17;
+  return function () {
+    return age;
+  };
+}
+let fun = abcd();
+fun();
