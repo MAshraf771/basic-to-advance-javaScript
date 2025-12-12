@@ -1,0 +1,99 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html body {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: black;
+  color: #fff;
+  font-family: sans-serif;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+}
+.form-container {
+  background-color: rgba(61, 61, 61, 0.8);
+  width: 300px;
+  height: 400px;
+  padding: 10px;
+  border-radius: 10px;
+}
+h1 {
+  text-align: center;
+  font-size: 25px;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+input {
+  height: 25px;
+  border: none;
+  outline: none;
+  padding: 10px;
+  background-color: rgba(79, 78, 78, 0.8);
+  color: #fff;
+  box-shadow: 0 0 1px 0 #fff;
+}
+
+textarea {
+  background-color: rgba(79, 78, 78, 0.8);
+  color: #fff;
+  box-shadow: 0 0 1px 0 #fff;
+  resize: none;
+  height: 50px;
+  outline: none;
+  border: none;
+}
+
+button {
+  background-color: black;
+  color: #fff;
+  border: none;
+  height: 30px;
+  cursor: pointer;
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.card {
+  width: 250px;
+  height: 180px;
+  border-radius: 10px;
+  background-color: rgba(79, 78, 78, 0.8);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.card-img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+}
+.card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.card-body {
+  text-align: center;
+}
