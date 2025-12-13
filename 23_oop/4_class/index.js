@@ -4,7 +4,6 @@ let role = document.querySelector("#role");
 let bio = document.querySelector("#bio");
 let url = document.querySelector("#url");
 let cardContainer = document.querySelector(".card-container");
-console.log(fullName, role, bio, url);
 
 class Mini_project {
   User = [];
@@ -29,7 +28,7 @@ class Mini_project {
   RenderUi() {
     this.User.forEach((item) => {
       cardContainer.innerHTML += `
-        <div class="card">
+        <div class="card" title="double click to remove" >
         <div class="card-img">
           <img src="../img/01be94b0b5bf03a50b5d6c4bfec78063.jpg" alt="">
         </div>
@@ -40,6 +39,18 @@ class Mini_project {
         </div>
       </div>
       `;
+    });
+    this.removeItem();
+  }
+
+  removeItem() {
+    let card = document.querySelectorAll(".card");
+    console.log(card);
+
+    card.forEach((item) => {
+      item.addEventListener("dblclick", function (edx) {
+        edx.target.remove();
+      });
     });
   }
 }
