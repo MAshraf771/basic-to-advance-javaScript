@@ -54,3 +54,14 @@ my.set("name", "ashraf");
 my.set("age", 17);
 my.set("isMarred", false);
 my.get("name");
+
+// ex
+function myMap(arr, fun) {
+  let newArr = [];
+  for (let i = 0; i < arr.length; i++) {
+    newArr.push(fun(arr[i], i, arr));
+  }
+  return newArr;
+}
+let as = myMap([40, 40, 50], (e) => e + 2);
+console.log(as);
